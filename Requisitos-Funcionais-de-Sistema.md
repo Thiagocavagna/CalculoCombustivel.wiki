@@ -1,3 +1,6 @@
+### Diagrama de Classes 
+![Diagrama de Classes](https://i.ibb.co/sgMWHWS/Thiago-Cavagna-drawio.png)
+
 | RF01       | Calcular Consumo   | 
 |------------------------|--------------------|
 | Função                 | Calcular o combustível que tem melhor rendimento         | 
