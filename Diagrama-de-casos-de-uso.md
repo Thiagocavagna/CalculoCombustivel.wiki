@@ -1,5 +1,3 @@
-## Diagrama de Caso de Uso
-
 ![Diagrama de casos de uso](https://i.ibb.co/86S4R8W/Thiago-Cavagna-Caso-de-uso-drawio.png)
 
 ### Requisito RF01 – Calcular Consumo
