@@ -1,4 +1,4 @@
-|  Requisito RF01       | Calcular Consumo   | 
+| RF01       | Calcular Consumo   | 
 |------------------------|--------------------|
 | Função                 | Calcular o combustível que tem melhor rendimento         | 
 | Descrição              | Com base nos dados informados pelo usuário, realiza o cálculo de qual combustível tem o melhor rendimento em termos de consumo.         | 
@@ -11,7 +11,7 @@
 | Pós condição           | O resultado deve ser exibido na tela, levando em consideração o cálculo.       | 
 | Efeitos colaterais     | Nenhum |
 
-|  Requisito RF02       | Editar Dados do Carro   | 
+| RF02       | Editar Dados do Carro   | 
 |------------------------|----------------------------|
 | Função                 | Permitir ao usuário editar os dados de consumo do carro.         | 
 | Descrição              | O sistema solicita ao usuário os dados de consumo do carro (em Km/L) com etanol e gasolina.         | 
@@ -24,7 +24,7 @@
 | Pós condição           | Os dados informados são armazenados no sistema.       | 
 | Efeitos colaterais     | Nenhum |
 
-|  Requisito RF03       | Iniciar Sistema   | 
+|  F03       | Iniciar Sistema   | 
 |------------------------|--------------------|
 | Função                 | Iniciar o sistema e exibir o menu principal.         | 
 | Descrição              | O sistema é inicializado e apresenta ao usuário as opções disponíveis no menu principal.         | 
@@ -37,7 +37,7 @@
 | Pós condição           | Menu principal é exibido na tela.       | 
 | Efeitos colaterais     | Nenhum |
 
-|  Requisito RF04       | Encerrar Sistema   | 
+| RF04       | Encerrar Sistema   | 
 |------------------------|--------------------|
 | Função                 | Permitir ao usuário encerrar o sistema.         | 
 | Descrição              | O sistema é encerrado após a confirmação do usuário.         | 
